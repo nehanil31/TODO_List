@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List</title>
+    <link rel="stylesheet" href="style.css"
+</head>
+<script src="work.js" defer></script>
+
+<body>
+    <header>
+        <nav class="container">
+            <div class="logo">
+                <img src="logo.png" alt="ToDo List">
+                <P>ToDo List</P>
+            </div>
+            <ul>
+                <a href="todo.html">
+                    <li>Home</li>
+                </a>
+                <a href="todo.html">
+                    <li>Contacts</li>
+                </a>
+                <a href="todo.html">
+                    <li>Sign in</li>
+                </a>
+            </ul>
+        </nav>
+    </header>
+    <div class="main">
+        <div class="scroll-container">
+            <img class="scroll-img" src="scroll.png" alt="Scroll image">
+            <div class="content">
+    <h1 class="todo-heading">To-Do List</h1>
+    <div class="task-list-wrapper">
+        <div class="container" id="todoContainer">
+            <!-- Tasks will appear here -->
+        </div>
+    </div>
+    <div class="add-task">
+        <input type="text" id="newTask" placeholder="Enter a task...">
+        <button id="addBtn">Add</button>
+    </div>
+</div>
+
+        </div>
+    </div>
+</body>
+</html>
